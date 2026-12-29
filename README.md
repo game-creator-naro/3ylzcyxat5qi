@@ -1,4 +1,4 @@
-# 無題のゲーム
+# カメラONまで10秒
 
 ▶ 遊ぶ: https://gcn-play.com/play/3ylzcyxat5qi
 （このゲームが公開されていない間、上の URL は開けません）

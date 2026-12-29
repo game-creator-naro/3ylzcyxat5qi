@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "gameId": "3ylzcyxat5qi",
-  "title": "無題のゲーム",
+  "title": "カメラONまで10秒",
   "versionId": "eeee6b5a-4cab-40d7-83ba-119d63438181",
-  "snapshotAt": "2026-12-29T05:20:21.657Z",
+  "snapshotAt": "2026-12-29T05:23:30.443Z",
   "playUrl": "https://gcn-play.com/play/3ylzcyxat5qi",
   "files": [
     {
       "path": "README.md",
       "mime": "text/markdown; charset=utf-8",
-      "bytes": 1868,
-      "sha256": "52671557c5d6042e3c4a83fe573ceb3e4818f59c7310c3d58f4b359fab61e3c3"
+      "bytes": 1872,
+      "sha256": "ef9201bf3813d573c897febf84a1007457ba038ad8d2cfdbc168e92c3c9f3c6b"
     },
     {
       "path": "index.html",
