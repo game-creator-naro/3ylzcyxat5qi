@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "gameId": "3ylzcyxat5qi",
+  "title": "無題のゲーム",
+  "versionId": "eeee6b5a-4cab-40d7-83ba-119d63438181",
+  "snapshotAt": "2026-12-29T05:20:21.657Z",
+  "playUrl": "https://gcn-play.com/play/3ylzcyxat5qi",
+  "files": [
+    {
+      "path": "README.md",
+      "mime": "text/markdown; charset=utf-8",
+      "bytes": 1868,
+      "sha256": "52671557c5d6042e3c4a83fe573ceb3e4818f59c7310c3d58f4b359fab61e3c3"
+    },
+    {
+      "path": "index.html",
+      "mime": "text/html; charset=utf-8",
+      "bytes": 3574452,
+      "sha256": "7171d8ce7a7b309adeed67d176491a9f25a1ad2b23fc6b0db85574f27dbc690e"
+    },
+    {
+      "path": "assets/images/cat.png",
+      "mime": "image/png",
+      "bytes": 257481,
+      "sha256": "ffe8041eaf25eca847f5b99c229913783032305496b557747c7fde9e2510fe22"
+    },
+    {
+      "path": "assets/images/laptop.png",
+      "mime": "image/png",
+      "bytes": 276420,
+      "sha256": "6abd95fd7f0e8db0ed91740d6b9df6db64821f61a46ea28f9988cec1ba8c8c50"
+    },
+    {
+      "path": "assets/music/rush.wav",
+      "mime": "audio/wav",
+      "bytes": 1323044,
+      "sha256": "c1fb1ba70144068d93874d28d0e7129456aac73258619661107064208b55e302"
+    },
+    {
+      "path": "assets/sfx/crowd.wav",
+      "mime": "audio/wav",
+      "bytes": 352878,
+      "sha256": "71d68b2c0b841f128a0a284db04b1d1c00bbf270973248b091add5377a527743"
+    },
+    {
+      "path": "assets/sfx/hello.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 29325,
+      "sha256": "5e50e7b9072780c8a2ed79a5df2a937007220cc8d5969c00088891047aa8da58"
+    },
+    {
+      "path": "assets/sfx/meow.wav",
+      "mime": "audio/wav",
+      "bytes": 176478,
+      "sha256": "b4e876701dd742613d4c9256c917362530e501ab2da638916bbc2ea5595c8662"
+    },
+    {
+      "path": "assets/sfx/snap.wav",
+      "mime": "audio/wav",
+      "bytes": 176478,
+      "sha256": "2b3970170d7ad9fdd18ee3c75ba2e2f5443a0beebd048737369ae40466cd350e"
+    },
+    {
+      "path": "assets/sfx/warning.mp3",
+      "mime": "audio/mpeg",
+      "bytes": 29325,
+      "sha256": "e3a0002af05fbd7ef836a2506107882f87b4efa9399cc1099e6d03761a373738"
+    }
+  ],
+  "skipped": []
+}
